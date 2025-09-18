@@ -1,0 +1,124 @@
+.home-page {
+  text-align: center;
+  padding: 2rem;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Hero Section */
+.hero {
+  background: #fefefe;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  margin-bottom: 3rem;
+}
+
+.hero h1 {
+  font-size: 2.5rem;
+  margin-bottom: 1rem;
+}
+
+.hero h1 span {
+  color: #ff7b54;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: #555;
+}
+
+.hero-img {
+  height: 200px;
+  margin: 1rem 0;
+}
+
+.hero-buttons {
+  margin-top: 1rem;
+}
+
+.btn {
+  text-decoration: none;
+  padding: 10px 18px;
+  margin: 0 8px;
+  border-radius: 8px;
+  transition: 0.3s;
+  display: inline-block;
+}
+
+.btn.primary {
+  background: #ff7b54;
+  color: white;
+}
+
+.btn.primary:hover {
+  background: #e46a47;
+}
+
+.btn.secondary {
+  border: 2px solid #ff7b54;
+  color: #ff7b54;
+}
+
+.btn.secondary:hover {
+  background: #ff7b54;
+  color: white;
+}
+
+/* Features Section */
+.features {
+  margin: 3rem 0;
+}
+
+.features h2 {
+  margin-bottom: 2rem;
+  font-size: 2rem;
+}
+
+.feature-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: wrap;
+}
+
+.feature-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 12px;
+  width: 250px;
+  text-align: center;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.feature-card:hover {
+  transform: translateY(-5px);
+}
+
+.feature-card img {
+  height: 70px;
+  margin-bottom: 1rem;
+}
+
+.feature-card h3 {
+  margin-bottom: 0.5rem;
+}
+
+/* Call to Action */
+.cta {
+  margin-top: 4rem;
+  background: #ff7b54;
+  color: white;
+  padding: 2rem;
+  border-radius: 16px;
+}
+
+.cta h2 {
+  margin-bottom: 1rem;
+}
+
+.cta p {
+  margin-bottom: 1.5rem;
+  font-size: 1.1rem;
+}

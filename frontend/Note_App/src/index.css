@@ -1,0 +1,17 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9fafb;
+}
+
+.container {
+  padding: 20px;
+}
+
+.page {
+  padding: 20px;
+}
+
+h1, h2 {
+  color: #111827;
+}

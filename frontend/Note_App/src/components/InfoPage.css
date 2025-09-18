@@ -1,0 +1,85 @@
+/* InfoPage.css */
+
+.info-page {
+  max-width: 600px;
+  margin: 40px auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.08);
+  font-family: Arial, sans-serif;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.info-page:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.12);
+}
+
+.info-page h2 {
+  margin-bottom: 20px;
+  font-size: 22px;
+  color: #222;
+  text-align: center;
+  border-bottom: 2px solid #eee;
+  padding-bottom: 10px;
+}
+
+.info-page p {
+  font-size: 15px;
+  color: #444;
+  margin: 12px 0;
+}
+
+.info-page strong {
+  color: #000;
+}
+
+.note-actions {
+  margin-top: 24px;
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.btn-edit,
+.btn-delete,
+.btn-back {
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 14px;
+  border: none;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s ease, transform 0.1s ease;
+}
+
+/* Edit button (green) */
+.btn-edit {
+  background: #28a745;
+  color: white;
+}
+.btn-edit:hover {
+  background: #218838;
+  transform: scale(1.05);
+}
+
+/* Delete button (red) */
+.btn-delete {
+  background: #dc3545;
+  color: white;
+}
+.btn-delete:hover {
+  background: #c82333;
+  transform: scale(1.05);
+}
+
+/* Back button (blue/gray) */
+.btn-back {
+  background: #6c757d;
+  color: white;
+}
+.btn-back:hover {
+  background: #5a6268;
+  transform: scale(1.05);
+}
